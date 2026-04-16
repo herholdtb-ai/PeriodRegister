@@ -17,8 +17,11 @@
    pip install -r requirements.txt
    ```
 
-2. **Configure the App**:
-   Ensure your database and secrets are configured in the `config/` directory (ignored by Git for security).
+2. **Configure Gmail Credentials**:
+   This application uses Gmail to send reports.
+   - **Account**: You must use a Gmail account.
+   - **Password**: Do **not** use your regular Gmail password. You must generate a **Gmail App Password** (often referred to as a Gmail API Key or App-specific password) from your Google Account security settings.
+   - **Setup**: Enter your Gmail address and the App Password when prompted by the application or in the `config/credentials.yaml` file.
 
 3. **Run the Application**:
    Double-click the `Run Learner Application.bat` file or run:
